@@ -1,0 +1,127 @@
+{
+    "name": "laravel/laravel",
+    "type": "project",
+    "description": "The Laravel Framework.",
+    "keywords": ["framework", "laravel"],
+    "license": "MIT",
+    "require": {
+        "php": "^8.0.2",
+        "barryvdh/laravel-dompdf": "^2.2",
+        "guzzlehttp/guzzle": "^7.2",
+        "laravel/framework": "^9.19",
+        "laravel/sanctum": "^3.0",
+        "laravel/tinker": "^2.7",
+        "laravel/ui": "^4.6",
+        "laravelcollective/html": "^6.4",
+        "maatwebsite/excel": "^3.1.48",
+        "proengsoft/laravel-jsvalidation": "^4.9",
+        "silviolleite/laravelpwa": "^2.0",
+        "spatie/laravel-permission": "^6.16",
+        "yajra/laravel-datatables-oracle": "^10.11"
+    },
+    "require-dev": {
+        "fakerphp/faker": "^1.9.1",
+        "laravel/pint": "^1.0",
+        "laravel/sail": "^1.0.1",
+        "mockery/mockery": "^1.4.4",
+        "nunomaduro/collision": "^6.1",
+        "phpunit/phpunit": "^9.5.10",
+        "spatie/laravel-ignition": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/",
+            "Module\\": "modules/",
+            "Roles\\": "modules/Roles/app/",
+            "RolesSeeders\\": "modules/Roles/database/seeders/",
+            "Users\\": "modules/Users/app/",
+            "UsersSeeders\\": "modules/Users/database/seeders/",
+            "Department\\": "modules/Department/app/",
+            "DepartmentSeeders\\": "modules/Department/database/seeders/",
+            "Years\\": "modules/Years/app/",
+            "YearsSeeders\\": "modules/Years/database/seeders/",
+            "Circulars\\": "modules/Circulars/app/",
+            "CircularsSeeders\\": "modules/Circulars/database/seeders/",
+            "Holiday\\": "modules/Holiday/app/",
+            "HolidaySeeders\\": "modules/Holiday/database/seeders/",
+            "Event\\": "modules/Event/app/",
+            "EventSeeders\\": "modules/Event/database/seeders/",
+            "Expense\\": "modules/Expense/app/",
+            "ExpenseSeeders\\": "modules/Expense/database/seeders/",
+            "ExpenseSupplier\\": "modules/ExpenseSupplier/app/",
+            "ExpenseSupplierSeeders\\": "modules/ExpenseSupplier/database/seeders/",
+            "ExpenseType\\": "modules/ExpenseType/app/",
+            "ExpenseTypeSeeders\\": "modules/ExpenseType/database/seeders/",
+            "AnnualCalendar\\": "modules/AnnualCalendar/app/",
+            "AnnualCalendarSeeders\\": "modules/AnnualCalendar/database/seeders/",
+            "SalaryGenerate\\": "modules/SalaryGenerate/app/",
+            "SalaryGenerateSeeders\\": "modules/SalaryGenerate/database/seeders/",
+            "StaffLeaveApply\\": "modules/StaffLeaveApply/app/",
+            "StaffLeaveApplySeeders\\": "modules/StaffLeaveApply/database/seeders/",
+            "StaffLeaveBalance\\": "modules/StaffLeaveBalance/app/",
+            "StaffLeaveBalanceSeeders\\": "modules/StaffLeaveBalance/database/seeders/",
+            "StaffLeaveApproval\\": "modules/StaffLeaveApproval/app/",
+            "StaffLeaveApprovalSeeders\\": "modules/StaffLeaveApproval/database/seeders/",
+            "StaffLeaveType\\": "modules/StaffLeaveType/app/",
+            "StaffLeaveTypeSeeders\\": "modules/StaffLeaveType/database/seeders/",
+            "SalaryIncrement\\": "modules/SalaryIncrement/app/",
+            "SalaryIncrementSeeders\\": "modules/SalaryIncrement/database/seeders/",
+            "ERPSchools\\": "modules/ERPSchools/app/",
+            "ERPSchoolsIncrementSeeders\\": "modules/ERPSchools/database/seeders/",
+            "CompanyInvoice\\": "modules/CompanyInvoice/app/",
+            "CompanyInvoiceSeeders\\": "modules/CompanyInvoice/database/seeders/",
+            "RanndassEnquiry\\": "modules/RanndassEnquiry/app/",
+            "RanndassEnquiryIncrementSeeders\\": "modules/RanndassEnquiry/database/seeders/",
+            "Passbook\\": "modules/Passbook/app/",
+            "PassbookProxySeeders\\": "modules/Passbook/database/seeders/",
+            "Career\\": "modules/Career/app/",
+            "CareerSeeders\\": "modules/Career/database/seeders/",
+            "Job\\": "modules/Job/app/",
+            "JobSeeders\\": "modules/Job/database/seeders/", 
+            "FaceAttendance\\": "modules/FaceAttendance/app/",
+            "FaceAttendanceSeeders\\": "modules/FaceAttendance/database/seeders/",
+            "Enquiry\\": "modules/Enquiry/app/",
+            "Document\\": "modules/Document/app/",
+            "DocumentsSeeders\\": "modules/Document/database/seeders/"        },
+        "files": [
+            "app/Http/Helpers.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi"
+        ],
+        "post-update-cmd": [
+            "@php artisan vendor:publish --tag=laravel-assets --ansi --force"
+        ],
+        "post-root-package-install": [
+            "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+        ],
+        "post-create-project-cmd": [
+            "@php artisan key:generate --ansi"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "dont-discover": []
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

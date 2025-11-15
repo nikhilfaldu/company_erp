@@ -1,0 +1,336 @@
+* {
+    border: 0;
+    vertical-align: top;
+}
+
+h1 {
+    padding-bottom: 20px;
+    font: bold 100% sans-serif;
+    text-align: center;
+}
+
+/* table */
+
+table {
+    font-size: 75%;
+    table-layout: fixed;
+    width: 100%;
+}
+
+
+th,
+td {
+    border-width: 1px;
+    padding: 0.5em;
+    position: relative;
+    text-align: left;
+    border-style: solid;
+    border-bottom: 0px !important;
+    border-right: 0px !important;
+}
+
+th:last-child,
+td:last-child {
+    border-right: 1px solid black !important;
+}
+
+tr:last-child td,
+tr:last-child th {
+    border-bottom: 1px solid black !important;
+
+}
+
+th {
+    background: #EEE;
+    border-color: black;
+}
+
+td {
+    border-color: black;
+}
+
+/* page */
+
+html {
+    font: 16px/1 'Open Sans', sans-serif;
+    overflow: auto;
+    padding: 0.5in;
+    background: #999;
+    cursor: default;
+}
+
+body {
+    box-sizing: border-box;
+    height: auto;
+    margin: 0 auto;
+    overflow: hidden;
+    padding: 0.5in;
+    width: 8.5in;
+    background: #FFF;
+    border-radius: 1px;
+    box-shadow: 0 0 1in -0.25in rgba(0, 0, 0, 0.5);
+}
+
+
+header {
+    margin: 0 0 1em;
+    text-align: center;
+}
+
+header:after {
+    clear: both;
+    content: "";
+    display: table;
+}
+
+header h1 {
+    background: #000;
+    border-radius: 0.25em;
+    color: #FFF;
+    margin: 0 0 1em;
+    padding: 0.5em 0;
+}
+
+header address {
+    font-size: 80%;
+    font-style: normal;
+    line-height: 1.25;
+    margin: 1em 1em 1em 0;
+}
+
+header address p {
+    margin: 0 0 0.25em;
+}
+
+header span {
+    margin: 0 0 1em 1em;
+    max-height: 25%;
+    max-width: 60%;
+    position: relative;
+}
+
+header img {
+    max-height: 100%;
+    max-width: 100%;
+}
+
+article,
+article address,
+table.meta,
+table.inventory {
+    margin: 0 0 1em;
+}
+
+article:after {
+    clear: both;
+    content: "";
+    display: table;
+}
+
+article address {
+    float: left;
+    font-size: 125%;
+    font-weight: bold;
+}
+
+/* table meta & balance */
+
+table.meta,
+table.balance {
+    float: right;
+    width: 36%;
+}
+
+table.metae {
+    float: left;
+    width: 50%;
+}
+
+table.metae th,
+table.metae td,
+table.meta th,
+table.meta td {
+    border: none !important;
+}
+
+table.meta:after,
+table.balance:after {
+    clear: both;
+    content: "";
+    display: table;
+}
+
+/* table meta */
+
+table.meta th {
+    width: 40%;
+}
+
+table.meta td {
+    width: 60%;
+}
+
+/* table items */
+
+table.inventory {
+    clear: both;
+    width: 100%;
+}
+
+table.inventory th {
+    font-weight: bold;
+}
+
+table.inventory td:nth-child(1) {
+    width: 26%;
+}
+
+table.inventory td:nth-child(2) {
+    width: 38%;
+}
+
+table.inventory td:nth-child(3) {
+    text-align: left;
+    width: 12%;
+}
+
+table.inventory td:nth-child(4) {
+    text-align: left;
+    width: 12%;
+}
+
+table.inventory td:nth-child(5) {
+    text-align: left;
+    width: 12%;
+}
+
+/* table balance */
+
+table.balance th,
+table.balance td {
+    width: 50%;
+}
+
+table.balance td {
+    text-align: left;
+}
+
+/* aside */
+
+aside h1 {
+    border: none;
+    border-width: 0 0 1px;
+    margin: 0 0 1em;
+}
+
+aside h1 {
+    border-color: #999;
+    border-bottom-style: solid;
+}
+
+.logo {
+    max-height: 100px;
+}
+
+
+@media print {
+    * {
+        -webkit-print-color-adjust: exact;
+    }
+
+    html {
+        background: none;
+        padding: 0;
+    }
+
+    body {
+        box-shadow: none;
+        margin: 0;
+    }
+
+    span:empty {
+        display: none;
+    }
+
+    .continue-link {
+        display: none;
+    }
+
+    #contBtn {
+        display: none;
+    }
+}
+
+@page {
+    margin: 0;
+}
+
+
+.school-invoice .inventory tr:first-child td,
+.school-invoice .inventory tr:first-child th {
+    border-bottom: 1px solid black !important;
+}
+
+.school-invoice article {
+    border: 1px solid black;
+    padding: 5px
+}
+
+.school-invoice .header {
+    display: flex;
+    align-items: center;
+
+}
+
+.school-invoice address {
+    text-align: left;
+    border-left: 1px solid black;
+    padding: 10px;
+}
+
+.school-invoice .logo {
+    max-height: 150px;
+    padding: 2px;
+    padding-top: 8px;
+}
+
+.school-invoice p {
+    margin: 2px !important;
+    font-style: italic;
+}
+
+.school-invoice .summary td, .school-invoice .summary {
+    padding: 0;
+}
+
+.school-invoice .summary .text {
+    padding: 5px 0px;
+    padding-left: 5px;
+}
+
+.school-invoice .brand {
+    display: flex;
+    justify-content: center;
+    font-size: 75%;
+}
+
+.school-invoice .border-right {
+    border-right: 1px solid black;
+}
+
+.school-invoice h1 {
+    padding-bottom: 10px;
+}
+
+.school-invoice table.inventory td:nth-child(2) {
+    width: auto;
+}
+
+.school-invoice .summary-gst {
+    font-size: 90%;
+}
+
+.school-invoice {
+    border-top: 15px solid;
+    border-bottom: 15px solid;
+}
